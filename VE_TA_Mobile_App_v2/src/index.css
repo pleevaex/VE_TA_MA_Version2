@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme styles are applied via class mappings in App.jsx (light/dark/high-contrast). */
